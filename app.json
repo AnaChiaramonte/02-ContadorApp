@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "02-ContadorApp",
+    "name": "ContadorApp",
     "slug": "02-ContadorApp",
     "version": "1.0.0",
     "orientation": "portrait",
